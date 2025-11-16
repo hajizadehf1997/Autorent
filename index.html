@@ -1,0 +1,1968 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>auto rent</title>
+    <link href="./src/css/output.css" rel="stylesheet" />
+  </head>
+  <body class="index-body bg-[#f4f4f4] dark:bg-gray-900">
+    <!-- #region website -->
+    <main class="w-full bg-[#f4f4f4] dark:bg-gray-900 max-w-[1440px] mx-auto">
+      <!-- #region header -->
+      <header
+        class="w-full lg:w-[1224px] h-[96px] bg-white dark:bg-gray-800 rounded-b-[16px] flex items-center justify-between px-6 lg:px-8 fixed top-0 z-20 lg:left-0 lg:right-0 mx-auto"
+      >
+        <a href="#"
+          ><img
+            src="./public/images/header/Logo.png"
+            alt="auto rent logo"
+            class="w-[125px] md:w-[151px] h-[50px] md:h-[59px] object-cover"
+          />
+        </a>
+        <div class="hidden lg:flex items-center gap-[40px]">
+          <nav class="flex gap-[40px] items-center justify-center">
+            <a
+              href="./List-of-rental-cars.html"
+              class="font-estedad-medium text-base text-gray-800 dark:text-gray-200 hover:text-primary transition"
+              >رزرو خودرو</a
+            >
+            <a
+              href="#"
+              class="font-estedad-medium text-base text-gray-800 dark:text-gray-200 hover:text-primary transition"
+              >خدمات ما</a
+            >
+            <a
+              href="./blog.html"
+              class="font-estedad-medium text-base text-gray-800 dark:text-gray-200 hover:text-primary transition"
+              >بلاگ</a
+            >
+            <a
+              href="./about.html"
+              class="font-estedad-medium text-base text-gray-800 dark:text-gray-200 hover:text-primary transition"
+              >درباره ما</a
+            >
+            <a
+              href="./contact-us.html"
+              class="font-estedad-medium text-base text-gray-800 dark:text-gray-200 hover:text-primary transition"
+              >تماس با ما</a
+            >
+          </nav>
+          <button>
+            <img
+              src="./public/images/svg/search-header.svg"
+              alt="search"
+              class="w-[24px] h-[24px]"
+            />
+          </button>
+        </div>
+        <a
+          href="./login.html"
+          class="hidden lg:flex w-[122px] h-10 px-4 py-1 rounded-lg gap-[8px] items-center justify-center bg-[#194BF0] text-white font-estedad-medium text-[16px]"
+        >
+          ورود/ثبت‌نام
+        </a>
+        <div class="flex items-center gap-4 lg:hidden">
+          <button>
+            <img
+              src="./public/images/svg/search-header.svg"
+              alt="search"
+              class="w-[24px] h-[24px]"
+            />
+          </button>
+          <button id="menu-toggle" class="focus:outline-none">
+            <img
+              src="./public/images/svg/hamburger-menu.svg"
+              alt="hamburger menu"
+            />
+          </button>
+        </div>
+      </header>
+      <div
+        id="mobile-menu"
+        class="hidden fixed top-[96px] right-0 w-full bg-white dark:bg-gray-800 rounded-2xl shadow-lg flex-col items-start p-6 gap-4 lg:hidden z-20"
+      >
+        <a
+          href="./List-of-rental-cars.html"
+          class="font-estedad-medium text-base text-gray-800 dark:text-gray-200 hover:text-primary transition"
+          >رزرو خودرو</a
+        >
+        <a
+          href="#"
+          class="font-estedad-medium text-base text-gray-200 hover:text-primary transition"
+          >خدمات ما</a
+        >
+        <a
+          href="./blog.html"
+          class="font-estedad-medium text-base text-gray-200 hover:text-primary transition"
+          >بلاگ</a
+        >
+        <a
+          href="#"
+          class="font-estedad-medium text-base text-gray-200 hover:text-primary transition"
+          >درباره ما</a
+        >
+        <a
+          href="#"
+          class="font-estedad-medium text-base text-gray-200 hover:text-primary transition"
+          >تماس با ما</a
+        >
+        <a
+          href="#"
+          class="w-full h-10 px-4 py-1 rounded-lg flex items-center justify-center bg-[#194BF0] text-white font-estedad-medium text-[16px]"
+        >
+          ورود/ثبت‌نام
+        </a>
+      </div>
+      <!-- #endregion header -->
+      <!-- #region slide -->
+      <section class="relative w-full h-[400px] md:h-[550px] lg:h-[683px]">
+        <img
+          src="./public/images/slide/slide-image1.png"
+          alt="suv car"
+          class="w-full h-full object-cover"
+        />
+        <div
+          class="absolute inset-0 z-10 flex items-center justify-center md:justify-start px-4 md:px-10 lg:right-[115px]"
+        >
+          <div
+            class="text-right text-white max-w-md md:max-w-xl space-y-3 md:space-y-5"
+          >
+            <h2
+              class="text-yellow-400 text-[22px] sm:text-[28px] md:text-[36px] md:text-center lg:text-[44px] font-estedad-bold leading-snug"
+            >
+              اتو رنت؛ سریع، آسان و به‌صرفه
+            </h2>
+            <p class="text-white text-sm sm:text-base font-estedad-regular">
+              سرویس دهنده‌ی رزرو خودرو در ایران در کمترین زمان ممکن!
+            </p>
+            <div
+              class="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center md:justify-start"
+            >
+              <a
+                href="./List-of-rental-cars.html"
+                class="bg-yellow-400 text-black font-estedad-regular text-xs sm:text-sm px-4 sm:px-6 py-2 rounded transition flex justify-center items-center gap-[5px]"
+              >
+                <img
+                  src="./public/images/svg/slide-car.svg"
+                  class="w-4 h-4 sm:w-5 sm:h-5"
+                />
+                <span>رزرو آسان خودرو</span>
+              </a>
+              <a
+                href="#"
+                class="border border-white text-white font-estedad-regular text-xs sm:text-sm px-4 sm:px-6 py-2 rounded transition flex justify-center items-center gap-[5px]"
+              >
+                <img
+                  src="./public/images/svg/slide-left-arrow.svg"
+                  class="w-4 h-4 sm:w-5 sm:h-5"
+                />
+                <span>تماس با ما</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- #endregion slide -->
+      <!-- #region car-rent-timing -->
+      <div
+        class="bg-white dark:bg-gray-800 rounded-2xl border border-[#D7D7D7] dark:border-gray-700 shadow-sm p-6 mx-auto w-full lg:w-[1224px] h-auto lg:h-[201px] -mt-20 relative z-10"
+      >
+        <div
+          class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4"
+        >
+          <div
+            class="flex flex-wrap items-center gap-2 font-estedad-medium text-[#494949] dark:text-gray-200"
+          >
+            <a
+              href="#"
+              class="text-[#494949] dark:text-gray-200 w-[155px] h-[40px] text-[14px] border border-[#D7D7D7] dark:border-gray-600 text-center py-2 rounded-full hover:bg-[#194BF0] hover:text-white transition"
+              >اجاره خودرو با راننده</a
+            >
+            <a
+              href="#"
+              class="text-[#494949] dark:text-gray-200 w-[155px] h-[40px] text-[14px] border border-[#D7D7D7] dark:border-gray-600 text-center py-2 rounded-full hover:bg-[#194BF0] hover:text-white transition"
+              >اجاره خودرو بی راننده</a
+            >
+            <a
+              href="#"
+              class="text-[#494949] dark:text-gray-200 w-[155px] h-[40px] text-[14px] border border-[#D7D7D7] dark:border-gray-600 text-center py-2 rounded-full hover:bg-[#194BF0] hover:text-white transition"
+              >اجاره ماشین عروس</a
+            >
+          </div>
+          <a href="#" class="text-[14px] text-[#194BF0] font-estedad-regular"
+            >اطلاعات بیشتر در مورد رزرو خودرو</a
+          >
+        </div>
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:flex items-start lg:items-center justify-center gap-4 lg:gap-0 mt-6 p-4"
+        >
+          <div class="flex flex-col gap-1 w-full lg:w-[450px]">
+            <label
+              class="text-xs md:text-sm font-estedad-regular text-[#757575] dark:text-gray-300 flex items-center gap-1"
+            >
+              <img
+                src="./public/images/svg/left-arrow-car-rent.svg"
+                alt="arrow-left"
+              />
+              محل تحویل خودرو
+            </label>
+            <select
+              class="h-[56px] font-estedad-medium border border-[#D7D7D7] dark:border-gray-600 bg-white dark:bg-gray-700 text-[#494949] dark:text-gray-200 lg:border-l-0 rounded-lg px-3 py-2 text-sm w-full"
+            >
+              <option>تهران-فرودگاه امام خمینی</option>
+              <option>فرودگاه مهرآباد</option>
+              <option>ترمینال جنوب</option>
+              <option>ترمینال غرب</option>
+            </select>
+          </div>
+          <div class="flex flex-col gap-1 w-full lg:w-auto">
+            <label
+              class="text-xs md:text-sm font-estedad-regular text-[#757575] dark:text-gray-300 flex items-center gap-1"
+            >
+              <img
+                src="./public/images/svg/left-arrow-car-rent.svg"
+                alt="arrow-left"
+              />
+              تاریخ تحویل
+            </label>
+            <input
+              type="date"
+              class="h-[56px] font-estedad-medium border border-[#D7D7D7] dark:border-gray-600 bg-white dark:bg-gray-700 text-[#494949] dark:text-gray-200 lg:border-l-0 rounded-lg px-3 py-2 text-sm w-full lg:w-40"
+            />
+          </div>
+          <div class="flex flex-col gap-1 w-full lg:w-auto">
+            <label
+              class="text-xs md:text-sm font-estedad-regular text-[#757575] dark:text-gray-300 flex items-center gap-1"
+            >
+              <img
+                src="./public/images/svg/left-arrow-car-rent.svg"
+                alt="arrow-left"
+              />
+              ساعت تحویل
+            </label>
+            <input
+              type="time"
+              class="h-[56px] font-estedad-medium border border-[#D7D7D7] dark:border-gray-600 bg-white dark:bg-gray-700 text-[#494949] dark:text-gray-200 lg:border-l-0 rounded-lg px-3 py-2 text-sm w-full lg:w-40"
+            />
+          </div>
+          <div class="flex flex-col gap-1 w-full lg:w-auto">
+            <label
+              class="text-xs md:text-sm font-estedad-regular text-[#757575] dark:text-gray-300 flex items-center gap-1"
+            >
+              <img
+                src="./public/images/svg/left-arrow-car-rent.svg"
+                alt="arrow-left"
+              />
+              تاریخ بازگشت
+            </label>
+            <input
+              type="date"
+              class="h-[56px] font-estedad-medium border border-[#D7D7D7] dark:border-gray-600 bg-white dark:bg-gray-700 text-[#494949] dark:text-gray-200 lg:border-l-0 rounded-lg px-3 py-2 text-sm w-full lg:w-40"
+            />
+          </div>
+          <div class="flex flex-col gap-1 w-full lg:w-auto">
+            <label
+              class="text-xs md:text-sm font-estedad-regular text-[#757575] dark:text-gray-300 flex items-center gap-1"
+            >
+              <img
+                src="./public/images/svg/left-arrow-car-rent.svg"
+                alt="arrow-left"
+              />
+              ساعت بازگشت
+            </label>
+            <input
+              type="time"
+              class="h-[56px] font-estedad-medium border border-[#D7D7D7] dark:border-gray-600 bg-white dark:bg-gray-700 text-[#494949] dark:text-gray-200 rounded-lg px-3 py-2 text-sm w-full lg:w-40"
+            />
+          </div>
+          <button
+            class="bg-yellow-400 hover:bg-yellow-500 font-bold rounded-[16px] w-full md:w-[56px] h-[56px] flex justify-center items-center mt-5.5 lg:mr-2"
+          >
+            <img src="./public/images/svg/search-car-rent.svg" alt="search" />
+          </button>
+        </div>
+      </div>
+      <!-- #endregion car-rent-timing -->
+      <!-- #region car-brands -->
+      <div
+        class="w-full h-auto gap-[56px] p-6 flex flex-wrap items-center justify-between mt-20 sm:gap-6 sm:mt-10 md:gap-8 md:mt-12 opacity-40"
+      >
+        <a href="#" class="w-[99.58px] h-[40px] flex justify-center">
+          <img
+            src="./public/images/brands/land-rover.png"
+            alt="land-rover"
+            class="filter grayscale object-contain"
+          />
+        </a>
+
+        <a href="#" class="w-[99.58px] h-[30px] flex justify-center">
+          <img
+            src="./public/images/brands/jeep.png"
+            alt="jeep"
+            class="filter grayscale object-contain"
+          />
+        </a>
+
+        <a href="#" class="w-[100px] h-[50px] flex justify-center">
+          <img
+            src="./public/images/brands/KIA.png"
+            alt="KIA"
+            class="filter grayscale object-contain"
+          />
+        </a>
+
+        <a href="#" class="w-[87px] h-[60px] flex justify-center">
+          <img
+            src="./public/images/brands/toyota.png"
+            alt="toyota"
+            class="filter grayscale object-contain"
+          />
+        </a>
+
+        <a href="#" class="w-[70px] h-[60px] flex justify-center">
+          <img
+            src="./public/images/brands/nissan.png"
+            alt="nissan"
+            class="filter grayscale object-contain"
+          />
+        </a>
+
+        <a href="#" class="w-[110px] h-[60px] flex justify-center">
+          <img
+            src="./public/images/brands/hundai.png"
+            alt="hundai"
+            class="filter grayscale object-contain"
+          />
+        </a>
+
+        <a href="#" class="w-[74px] h-[60px] flex justify-center">
+          <img
+            src="./public/images/brands/honda.png"
+            alt="honda"
+            class="filter grayscale object-contain"
+          />
+        </a>
+
+        <a href="#" class="w-[80px] h-[80px] flex justify-center">
+          <img
+            src="./public/images/brands/mercedes.png"
+            alt="mercedes"
+            class="filter grayscale object-contain"
+          />
+        </a>
+
+        <a href="#" class="w-[93px] h-[70px] flex justify-center">
+          <img
+            src="./public/images/brands/lexus.png"
+            alt="lexus"
+            class="filter grayscale object-contain"
+          />
+        </a>
+
+        <a href="#" class="w-[80px] h-[80px] flex justify-center">
+          <img
+            src="./public/images/brands/bmw.png"
+            alt="bmw"
+            class="filter grayscale object-contain"
+          />
+        </a>
+      </div>
+      <!-- #endregion car-brands -->
+      <!-- #region features -->
+      <div class="relative flex justify-center items-center mt-20">
+        <img
+          src="./public/images/features/feature-image1.jpg"
+          alt="luxurious car parked highway"
+          class="w-full h-[250px] object-cover rounded-[16px] brightness-45 md:w-[900px] md:h-[240px] lg:w-[1224px] lg:h-[292px]"
+        />
+        <div
+          class="absolute w-[90%] top-[12px] text-center md:w-[720px] md:top-[20px] lg:w-[845px] lg:top-[24px]"
+        >
+          <h2
+            class="text-yellow-400 text-[18px] font-estedad-bold md:text-[20px] lg:text-[24px]"
+          >
+            چرا اتو رنت؟
+          </h2>
+          <p
+            class="text-white text-[13px] font-estedad-regular leading-loose mt-3 md:text-[15px] md:mt-4 lg:text-[18px] lg:mt-5"
+          >
+            اجاره خودرو از یک شرکت اجاره خودرو با سابقه به شما کمک می‌کند تا در
+            مسافرت ها، قرار ملاقات‌ های مهم، مجالس و مراسم‌های خانوادگی ماشین
+            مناسب خود را در اختیار داشته باشید. اگر شما اصلا خودرویی در اختیار
+            ندارید یا خودروی شما مطمئن نیست، می‌توانید از سوییچ، خودروی مناسب
+            خود را کرایه کرده و با آسودگی به سفر بروید.
+          </p>
+        </div>
+      </div>
+
+      <div
+        class="flex flex-col justify-center items-center gap-6 mx-auto -mt-10 relative z-10 md:flex-row md:gap-[30px] md:-mt-14 lg:gap-[40px] lg:-mt-17"
+      >
+        <div
+          class="w-[90%] h-auto border border-[#D7D7D7] dark:border-gray-600 rounded-[16px] bg-white dark:bg-gray-800 text-center p-5 md:w-[280px] md:h-[186px] md:p-7 lg:w-[312px]"
+        >
+          <div class="flex justify-center items-center mb-2">
+            <img
+              src="./public/images/features/feature-image2.png"
+              alt="Delivery on site"
+              class="w-[40px] md:w-auto"
+            />
+          </div>
+          <h2
+            class="text-[14px] md:text-[16px] font-estedad-semibold text-[#414141] dark:text-gray-200 mb-2"
+          >
+            تحویل در محل
+          </h2>
+          <p
+            class="text-[11px] md:text-[12px] font-estedad-regular text-[#757575] dark:text-gray-400"
+          >
+            تحویل خودرو در زمان و مکان تعیین شده توسط شما خواهد بود.
+          </p>
+        </div>
+
+        <div
+          class="w-[90%] h-auto border border-[#D7D7D7] dark:border-gray-600 rounded-[16px] bg-white dark:bg-gray-800 text-center p-5 md:w-[280px] md:h-[186px] md:p-7 lg:w-[312px]"
+        >
+          <div class="flex justify-center items-center mb-2">
+            <img
+              src="./public/images/features/feature-image3.png"
+              alt="24h support"
+              class="w-[40px] md:w-auto"
+            />
+          </div>
+          <h2
+            class="text-[14px] md:text-[16px] font-estedad-semibold text-[#414141] dark:text-gray-200 mb-2"
+          >
+            پشتیبانی 24 ساعته
+          </h2>
+          <p
+            class="text-[11px] md:text-[12px] font-estedad-regular text-[#757575] dark:text-gray-400"
+          >
+            کارشناسان ما در هر زمان و مکان، پاسخگوی سوالات شما خواهند بود.
+          </p>
+        </div>
+
+        <div
+          class="w-[90%] h-auto border border-[#D7D7D7] dark:border-gray-600 rounded-[16px] bg-white dark:bg-gray-800 text-center p-5 md:w-[280px] md:h-[186px] md:p-7 lg:w-[312px]"
+        >
+          <div class="flex justify-center items-center mb-2">
+            <img
+              src="./public/images/features/feature-image4.png"
+              alt="Reasonable price"
+              class="w-[40px] md:w-auto"
+            />
+          </div>
+          <h2
+            class="text-[14px] md:text-[16px] font-estedad-semibold text-[#414141] dark:text-gray-200 mb-2"
+          >
+            قیمت مناسب
+          </h2>
+          <p
+            class="text-[11px] md:text-[12px] font-estedad-regular text-[#757575] dark:text-gray-400"
+          >
+            هدف ما، ارائه بهترین خدمات با مناسب ترین قیمت ممکن است.
+          </p>
+        </div>
+      </div>
+      <!-- #endregion features -->
+      <!-- #region car-type -->
+      <div
+        class="w-full h-auto flex flex-col justify-center items-center gap-4 mt-20 md:flex-row md:flex-wrap md:gap-6 lg:h-[144px] lg:flex-nowrap lg:gap-[8px]"
+      >
+        <a
+          href="#"
+          class="w-[90%] h-[150px] border-[1px] p-4 border-[#D7D7D7] dark:border-gray-600 rounded-[16px] bg-white dark:bg-gray-800 border-b-[#FDB713] border-b-[7px] md:w-[200px] md:h-[130px] lg:w-[238.4px] lg:h-[144px] hover:bg-[#FDB713] dark:hover:bg-[#FDB713] transition-colors duration-300"
+        >
+          <h2
+            class="font-estedad-semibold text-[18px] md:text-[20px] lg:text-[24px] text-[#494949] dark:text-gray-200 text-center"
+          >
+            کوپه
+          </h2>
+          <div class="flex justify-center items-center">
+            <img src="./public/images/car-types/coupe.png" alt="coupe" />
+          </div>
+        </a>
+
+        <a
+          href="#"
+          class="w-[90%] h-[150px] border-[1px] p-4 border-[#D7D7D7] dark:border-gray-600 rounded-[16px] bg-white dark:bg-gray-800 border-b-[#FDB713] border-b-[7px] md:w-[200px] md:h-[130px] lg:w-[238.4px] lg:h-[144px] hover:bg-[#FDB713] dark:hover:bg-[#FDB713] transition-colors duration-300"
+        >
+          <h2
+            class="font-estedad-semibold text-[18px] md:text-[20px] lg:text-[24px] text-[#494949] dark:text-gray-200 text-center"
+          >
+            سدان
+          </h2>
+          <div class="flex justify-center items-center">
+            <img src="./public/images/car-types/sedan.png" alt="sedan" />
+          </div>
+        </a>
+
+        <a
+          href="#"
+          class="w-[90%] h-[150px] border-[1px] p-4 border-[#D7D7D7] dark:border-gray-600 rounded-[16px] bg-white dark:bg-gray-800 border-b-[#FDB713] border-b-[7px] md:w-[200px] md:h-[130px] lg:w-[238.4px] lg:h-[144px] hover:bg-[#FDB713] dark:hover:bg-[#FDB713] transition-colors duration-300"
+        >
+          <h2
+            class="font-estedad-semibold text-[18px] md:text-[20px] lg:text-[24px] text-[#494949] dark:text-gray-200 text-center"
+          >
+            کروک
+          </h2>
+          <div class="flex justify-center items-center">
+            <img src="./public/images/car-types/croc.png" alt="croc" />
+          </div>
+        </a>
+
+        <a
+          href="#"
+          class="w-[90%] h-[150px] border-[1px] p-4 border-[#D7D7D7] dark:border-gray-600 rounded-[16px] bg-white dark:bg-gray-800 border-b-[#FDB713] border-b-[7px] md:w-[200px] md:h-[130px] lg:w-[238.4px] lg:h-[144px] hover:bg-[#FDB713] dark:hover:bg-[#FDB713] transition-colors duration-300"
+        >
+          <h2
+            class="font-estedad-semibold text-[18px] md:text-[20px] lg:text-[24px] text-[#494949] dark:text-gray-200 text-center"
+          >
+            شاسی‌بلند
+          </h2>
+          <div class="flex justify-center items-center">
+            <img
+              src="./public/images/car-types/long chassis.png"
+              alt="long chassis"
+            />
+          </div>
+        </a>
+
+        <a
+          href="#"
+          class="w-[90%] h-[150px] border-[1px] p-4 border-[#D7D7D7] dark:border-gray-600 rounded-[16px] bg-white dark:bg-gray-800 border-b-[#FDB713] border-b-[7px] md:w-[200px] md:h-[130px] lg:w-[238.4px] lg:h-[144px] hover:bg-[#FDB713] dark:hover:bg-[#FDB713] transition-colors duration-300"
+        >
+          <h2
+            class="font-estedad-semibold text-[18px] md:text-[20px] lg:text-[24px] text-[#494949] dark:text-gray-200 text-center"
+          >
+            اسپرت
+          </h2>
+          <div class="flex justify-center items-center">
+            <img src="./public/images/car-types/sport.png" alt="sport" />
+          </div>
+        </a>
+      </div>
+      <!-- #endregion car-type -->
+      <!-- #region car rent-card -->
+      <div class="mt-20">
+        <div class="text-center">
+          <h2
+            class="text-[24px] font-estedad-light text-[#757575] dark:text-gray-400 mb-5"
+          >
+            مشاهده موجودی خودروها
+          </h2>
+        </div>
+        <div class="text-center">
+          <h2
+            class="text-[34px] font-estedad-bold text-[#494949] dark:text-gray-200"
+          >
+            رزرو خودرو در <span class="text-[#D79C10]">اتورنت</span>
+          </h2>
+        </div>
+      </div>
+
+      <div class="text-center mt-[20px] relative w-full">
+        <div
+          class="flex justify-center items-center gap-[8px] sm:flex-col sm:gap-3 md:flex-row md:gap-3 lg:flex-row lg:gap-[8px]"
+        >
+          <a
+            href="#"
+            class="w-[128px] h-[48px] border-[1px] border-[#194BF0] dark:border-[#4A90E2] rounded-[8px] sm:w-full md:w-[128px] lg:w-[128px] hover:bg-[#194BF0] dark:hover:bg-[#4A90E2] transition"
+          >
+            <h2
+              class="text-center p-3 text-[#194BF0] dark:text-[#4A90E2] font-estedad-medium text-[14px] hover:text-white dark:hover:text-white"
+            >
+              پرطرفدار
+            </h2>
+          </a>
+          <a
+            href="#"
+            class="w-[128px] h-[48px] border-[1px] border-[#194BF0] dark:border-[#4A90E2] rounded-[8px] sm:w-full md:w-[128px] lg:w-[128px] hover:bg-[#194BF0] dark:hover:bg-[#4A90E2] transition"
+          >
+            <h2
+              class="text-center p-3 text-[#194BF0] dark:text-[#4A90E2] font-estedad-medium text-[14px] hover:text-white dark:hover:text-white"
+            >
+              لوکس
+            </h2>
+          </a>
+          <a
+            href="#"
+            class="w-[128px] h-[48px] border-[1px] border-[#194BF0] dark:border-[#4A90E2] rounded-[8px] sm:w-full md:w-[128px] lg:w-[128px] hover:bg-[#194BF0] dark:hover:bg-[#4A90E2] transition"
+          >
+            <h2
+              class="text-center p-3 text-[#194BF0] dark:text-[#4A90E2] font-estedad-medium text-[14px] hover:text-white dark:hover:text-white"
+            >
+              اقتصادی
+            </h2>
+          </a>
+        </div>
+        <div
+          class="static mt-8 translate-y-0 md:absolute md:left-12 md:bottom-0 md:-translate-y-1/2 md:flex md:justify-center md:items-center lg:absolute lg:left-43 lg:bottom-0 lg:-translate-y-1/2 lg:flex lg:justify-center lg:items-center"
+        >
+          <a
+            href="./List-of-rental-cars.html"
+            class="flex justify-center items-center"
+          >
+            <h2 class="font-estedad-medium text-[18px] text-[#194BF0]">
+              مشاهده همه
+            </h2>
+            <img
+              src="./public/images/svg/arrow-left-card.svg"
+              alt="arrow-left"
+            />
+          </a>
+        </div>
+      </div>
+      <div
+        class="w-full flex flex-wrap justify-center items-center gap-[15px] mt-10 relative"
+      >
+        <div
+          class="w-[392px] h-[510px] bg-white dark:bg-gray-800 rounded-[12px] border border-[#D7D7D7] dark:border-gray-600 overflow-hidden"
+        >
+          <div class="p-[10px]">
+            <img
+              src="./public/images/car-rent-card/card-image1.jpg"
+              alt="car"
+              class="border-[1px] border-[#F3F3F3] rounded-[12px]"
+            />
+            <h2
+              class="font-estedad-semibold text-[16px] mb-3 mt-1 text-black dark:text-gray-200"
+            >
+              اجاره بنز E350 سدان
+            </h2>
+            <h3
+              class="font-estedad-light text-[12px] mb-3 text-[#757575] dark:text-gray-400"
+            >
+              مدل:2016
+            </h3>
+            <div
+              class="w-full h-[44px] flex bg-[#F3F3F3] dark:bg-gray-700 rounded-[8px] p-3.5 mb-3"
+            >
+              <h3
+                class="font-estedad-regular text-[12px] w-[60px] mb-3 text-[#757575] dark:text-gray-300"
+              >
+                از ۱ تا ۳۰ روز:
+              </h3>
+              <h3
+                class="font-estedad-medium text-[16px] w-[241px] text-[#194BF0] dark:text-[#4A90E2] mr-1 mb-3"
+              >
+                ۸,۵۰۰,۰۰۰
+              </h3>
+              <h3
+                class="font-estedad-light text-[12px] w-[27px] mb-3 text-[#757575] dark:text-gray-300"
+              >
+                روزانه
+              </h3>
+            </div>
+            <div
+              class="w-full h-[44px] flex bg-[#F3F3F3] dark:bg-gray-700 rounded-[8px] p-3.5"
+            >
+              <h3
+                class="font-estedad-regular text-[12px] w-[60px] mb-3 text-[#757575] dark:text-gray-300"
+              >
+                از ۱ تا ۳۰ روز:
+              </h3>
+              <h3
+                class="font-estedad-medium text-[16px] w-[241px] text-[#194BF0] dark:text-[#4A90E2] mr-1 mb-3"
+              >
+                ۸,۵۰۰,۰۰۰
+              </h3>
+              <h3
+                class="font-estedad-light text-[12px] w-[27px] mb-3 text-[#757575] dark:text-gray-300"
+              >
+                ماهانه
+              </h3>
+            </div>
+            <div
+              class="border-t-1 border-t-[#D7D7D7] flex justify-between items-centerw-[full] mt-3"
+            >
+              <h3
+                class="font-estedad-regular text-[12px] w-[65] mt-1 text-black dark:text-gray-300"
+              >
+                مبلغ ضمانت:
+              </h3>
+              <h3
+                class="font-estedad-medium text-[12px] w-[85] mt-1 text-black dark:text-gray-200"
+              >
+                ۸۰ میلیون تومان
+              </h3>
+            </div>
+            <a
+              href="#"
+              class="w-full bg-[#194BF0] rounded-[8px] text-white font-estedad-medium text-[14px] flex items-center justify-center mt-2 px-16 py-2"
+              >درخواست رزرو</a
+            >
+          </div>
+        </div>
+        <div
+          class="w-[392px] h-[510px] bg-white dark:bg-gray-800 rounded-[12px] border border-[#D7D7D7] dark:border-gray-600 overflow-hidden"
+        >
+          <div class="p-[10px]">
+            <img
+              src="./public/images/car-rent-card/card-image2.jpg"
+              alt="car"
+              class="border-[1px] border-[#F3F3F3] rounded-[12px]"
+            />
+            <h2
+              class="font-estedad-semibold text-[16px] mb-3 mt-1 text-black dark:text-gray-200"
+            >
+              اجاره تویوتا لندکروز در تهران 2013
+            </h2>
+            <h3
+              class="font-estedad-light text-[12px] mb-3 text-[#757575] dark:text-gray-400"
+            >
+              مدل:2016
+            </h3>
+            <div
+              class="w-full h-[44px] flex bg-[#F3F3F3] dark:bg-gray-700 rounded-[8px] p-3.5 mb-3"
+            >
+              <h3
+                class="font-estedad-regular text-[12px] w-[60px] mb-3 text-[#757575] dark:text-gray-300"
+              >
+                از ۱ تا ۳۰ روز:
+              </h3>
+              <h3
+                class="font-estedad-medium text-[16px] w-[241px] text-[#194BF0] dark:text-[#4A90E2] mr-1 mb-3"
+              >
+                ۸,۵۰۰,۰۰۰
+              </h3>
+              <h3
+                class="font-estedad-light text-[12px] w-[27px] mb-3 text-[#757575] dark:text-gray-300"
+              >
+                روزانه
+              </h3>
+            </div>
+            <div
+              class="w-full h-[44px] flex bg-[#F3F3F3] dark:bg-gray-700 rounded-[8px] p-3.5"
+            >
+              <h3
+                class="font-estedad-regular text-[12px] w-[60px] mb-3 text-[#757575] dark:text-gray-300"
+              >
+                از ۱ تا ۳۰ روز:
+              </h3>
+              <h3
+                class="font-estedad-medium text-[16px] w-[241px] text-[#194BF0] dark:text-[#4A90E2] mr-1 mb-3"
+              >
+                ۸,۵۰۰,۰۰۰
+              </h3>
+              <h3
+                class="font-estedad-light text-[12px] w-[27px] mb-3 text-[#757575] dark:text-gray-300"
+              >
+                ماهانه
+              </h3>
+            </div>
+            <div
+              class="border-t-1 border-t-[#D7D7D7] flex justify-between items-centerw-[full] mt-3"
+            >
+              <h3
+                class="font-estedad-regular text-[12px] w-[65] mt-1 text-black dark:text-gray-300"
+              >
+                مبلغ ضمانت:
+              </h3>
+              <h3
+                class="font-estedad-medium text-[12px] w-[85] mt-1 text-black dark:text-gray-200"
+              >
+                ۸۰ میلیون تومان
+              </h3>
+            </div>
+            <a
+              href="#"
+              class="w-full bg-[#194BF0] rounded-[8px] text-white font-estedad-medium text-[14px] flex items-center justify-center mt-2 px-16 py-2"
+              >درخواست رزرو</a
+            >
+          </div>
+        </div>
+        <div
+          class="w-[392px] h-[510px] bg-white dark:bg-gray-800 rounded-[12px] border border-[#E6E6E6] dark:border-gray-600 overflow-hidden relative"
+        >
+          <div class="p-[10px]">
+            <img
+              src="./public/images/car-rent-card/card-image3.jpg"
+              alt="car"
+              class="border-[1px] border-[#F3F3F3] rounded-[12px]"
+            />
+            <span
+              class="w-[32px] h-[29px] bg-[#08237D] text-white p-1 rounded-[8px] absolute left-4 top-4 font-estedad-medium text-[14px]"
+              >٪۲۰</span
+            >
+            <h2
+              class="font-estedad-semibold text-[16px] mb-3 mt-1 text-black dark:text-gray-200"
+            >
+              اجاره جنسیس کوپه
+            </h2>
+            <h3
+              class="font-estedad-light text-[12px] mb-3 text-[#757575] dark:text-gray-400"
+            >
+              مدل:2016
+            </h3>
+            <div
+              class="w-full h-[44px] flex bg-[#F3F3F3] dark:bg-gray-700 rounded-[8px] p-3.5 mb-3"
+            >
+              <h3
+                class="font-estedad-regular text-[12px] w-[60px] mb-3 text-[#757575] dark:text-gray-300"
+              >
+                از ۱ تا ۳۰ روز:
+              </h3>
+              <h3
+                class="font-estedad-medium text-[16px] w-[241px] text-[#194BF0] dark:text-[#4A90E2] mr-1 mb-3"
+              >
+                ۸,۵۰۰,۰۰۰
+              </h3>
+              <h3
+                class="font-estedad-light text-[12px] w-[27px] mb-3 text-[#757575] dark:text-gray-300"
+              >
+                روزانه
+              </h3>
+            </div>
+            <div
+              class="w-full h-[44px] flex bg-[#F3F3F3] dark:bg-gray-700 rounded-[8px] p-3.5"
+            >
+              <h3
+                class="font-estedad-regular text-[12px] w-[60px] mb-3 text-[#757575] dark:text-gray-300"
+              >
+                از ۱ تا ۳۰ روز:
+              </h3>
+              <h3
+                class="font-estedad-medium text-[16px] w-[241px] text-[#194BF0] dark:text-[#4A90E2] mr-1 mb-3"
+              >
+                ۸,۵۰۰,۰۰۰
+              </h3>
+              <h3
+                class="font-estedad-light text-[12px] w-[27px] mb-3 text-[#757575] dark:text-gray-300"
+              >
+                ماهانه
+              </h3>
+            </div>
+            <div
+              class="border-t-1 border-t-[#D7D7D7] flex justify-between items-centerw-[full] mt-3"
+            >
+              <h3
+                class="font-estedad-regular text-[12px] w-[65] mt-1 text-black dark:text-gray-300"
+              >
+                مبلغ ضمانت:
+              </h3>
+              <h3
+                class="font-estedad-medium text-[12px] w-[85] mt-1 text-black dark:text-gray-200"
+              >
+                ۸۰ میلیون تومان
+              </h3>
+            </div>
+            <a
+              href="#"
+              class="w-full bg-[#194BF0] rounded-[8px] text-white font-estedad-medium text-[14px] flex items-center justify-center mt-2 px-16 py-2"
+              >درخواست رزرو</a
+            >
+          </div>
+        </div>
+        <div
+          class="w-[392px] h-[510px] bg-white dark:bg-gray-800 rounded-[12px] border border-[#D7D7D7] dark:border-gray-600 overflow-hidden"
+        >
+          <div class="p-[10px]">
+            <img
+              src="./public/images/car-rent-card/card-image4.jpg"
+              alt="car"
+              class="border-[1px] border-[#F3F3F3] rounded-[12px]"
+            />
+            <h2
+              class="font-estedad-semibold text-[16px] mb-3 mt-1 text-black dark:text-gray-200"
+            >
+              اجاره بی ام و 528
+            </h2>
+            <h3
+              class="font-estedad-light text-[12px] mb-3 text-[#757575] dark:text-gray-400"
+            >
+              مدل:2016
+            </h3>
+            <div
+              class="w-full h-[44px] flex bg-[#F3F3F3] dark:bg-gray-700 rounded-[8px] p-3.5 mb-3"
+            >
+              <h3
+                class="font-estedad-regular text-[12px] w-[60px] mb-3 text-[#757575] dark:text-gray-300"
+              >
+                از ۱ تا ۳۰ روز:
+              </h3>
+              <h3
+                class="font-estedad-medium text-[16px] w-[241px] text-[#194BF0] dark:text-[#4A90E2] mr-1 mb-3"
+              >
+                ۸,۵۰۰,۰۰۰
+              </h3>
+              <h3
+                class="font-estedad-light text-[12px] w-[27px] mb-3 text-[#757575] dark:text-gray-300"
+              >
+                روزانه
+              </h3>
+            </div>
+            <div
+              class="w-full h-[44px] flex bg-[#F3F3F3] dark:bg-gray-700 rounded-[8px] p-3.5"
+            >
+              <h3
+                class="font-estedad-regular text-[12px] w-[60px] mb-3 text-[#757575] dark:text-gray-300"
+              >
+                از ۱ تا ۳۰ روز:
+              </h3>
+              <h3
+                class="font-estedad-medium text-[16px] w-[241px] text-[#194BF0] dark:text-[#4A90E2] mr-1 mb-3"
+              >
+                ۸,۵۰۰,۰۰۰
+              </h3>
+              <h3
+                class="font-estedad-light text-[12px] w-[27px] mb-3 text-[#757575] dark:text-gray-300"
+              >
+                ماهانه
+              </h3>
+            </div>
+            <div
+              class="border-t-1 border-t-[#D7D7D7] flex justify-between items-centerw-[full] mt-3"
+            >
+              <h3
+                class="font-estedad-regular text-[12px] w-[65] mt-1 text-black dark:text-gray-300"
+              >
+                مبلغ ضمانت:
+              </h3>
+              <h3
+                class="font-estedad-medium text-[12px] w-[85] mt-1 text-black dark:text-gray-200"
+              >
+                ۸۰ میلیون تومان
+              </h3>
+            </div>
+            <a
+              href="#"
+              class="w-full bg-[#194BF0] rounded-[8px] text-white font-estedad-medium text-[14px] flex items-center justify-center mt-2 px-16 py-2"
+              >درخواست رزرو</a
+            >
+          </div>
+        </div>
+        <div
+          class="w-[392px] h-[510px] bg-white dark:bg-gray-800 rounded-[12px] border border-[#D7D7D7] dark:border-gray-600 overflow-hidden"
+        >
+          <div class="p-[10px]">
+            <img
+              src="./public/images/car-rent-card/card-image5.jpg"
+              alt="car"
+              class="border-[1px] border-[#F3F3F3] rounded-[12px]"
+            />
+            <h2
+              class="font-estedad-semibold text-[16px] mb-3 mt-1 text-black dark:text-gray-200"
+            >
+              اجاره هیوندای توسان 2014
+            </h2>
+            <h3
+              class="font-estedad-light text-[12px] mb-3 text-[#757575] dark:text-gray-400"
+            >
+              مدل:2016
+            </h3>
+            <div
+              class="w-full h-[44px] flex bg-[#F3F3F3] dark:bg-gray-700 rounded-[8px] p-3.5 mb-3"
+            >
+              <h3
+                class="font-estedad-regular text-[12px] w-[60px] mb-3 text-[#757575] dark:text-gray-300"
+              >
+                از ۱ تا ۳۰ روز:
+              </h3>
+              <h3
+                class="font-estedad-medium text-[16px] w-[241px] text-[#194BF0] dark:text-[#4A90E2] mr-1 mb-3"
+              >
+                ۸,۵۰۰,۰۰۰
+              </h3>
+              <h3
+                class="font-estedad-light text-[12px] w-[27px] mb-3 text-[#757575] dark:text-gray-300"
+              >
+                روزانه
+              </h3>
+            </div>
+            <div
+              class="w-full h-[44px] flex bg-[#F3F3F3] dark:bg-gray-700 rounded-[8px] p-3.5"
+            >
+              <h3
+                class="font-estedad-regular text-[12px] w-[60px] mb-3 text-[#757575] dark:text-gray-300"
+              >
+                از ۱ تا ۳۰ روز:
+              </h3>
+              <h3
+                class="font-estedad-medium text-[16px] w-[241px] text-[#194BF0] dark:text-[#4A90E2] mr-1 mb-3"
+              >
+                ۸,۵۰۰,۰۰۰
+              </h3>
+              <h3
+                class="font-estedad-light text-[12px] w-[27px] mb-3 text-[#757575] dark:text-gray-300"
+              >
+                ماهانه
+              </h3>
+            </div>
+            <div
+              class="border-t-1 border-t-[#D7D7D7] flex justify-between items-centerw-[full] mt-3"
+            >
+              <h3
+                class="font-estedad-regular text-[12px] w-[65] mt-1 text-black dark:text-gray-300"
+              >
+                مبلغ ضمانت:
+              </h3>
+              <h3
+                class="font-estedad-medium text-[12px] w-[85] mt-1 text-black dark:text-gray-200"
+              >
+                ۸۰ میلیون تومان
+              </h3>
+            </div>
+            <a
+              href="#"
+              class="w-full bg-[#194BF0] rounded-[8px] text-white font-estedad-medium text-[14px] flex items-center justify-center mt-2 px-16 py-2"
+              >درخواست رزرو</a
+            >
+          </div>
+        </div>
+        <div
+          class="w-[392px] h-[510px] bg-white dark:bg-gray-800 rounded-[12px] border border-[#D7D7D7] dark:border-gray-600 overflow-hidden"
+        >
+          <div class="p-[10px]">
+            <img
+              src="./public/images/car-rent-card/card-image6.jpg"
+              alt="car"
+              class="border-[1px] border-[#F3F3F3] rounded-[12px]"
+            />
+            <h2
+              class="font-estedad-semibold text-[16px] mb-3 mt-1 text-black dark:text-gray-200"
+            >
+              اجاره بنز sl کروک
+            </h2>
+            <h3
+              class="font-estedad-light text-[12px] mb-3 text-[#757575] dark:text-gray-400"
+            >
+              مدل:2016
+            </h3>
+            <div
+              class="w-full h-[44px] flex bg-[#F3F3F3] dark:bg-gray-700 rounded-[8px] p-3.5 mb-3"
+            >
+              <h3
+                class="font-estedad-regular text-[12px] w-[60px] mb-3 text-[#757575] dark:text-gray-300"
+              >
+                از ۱ تا ۳۰ روز:
+              </h3>
+              <h3
+                class="font-estedad-medium text-[16px] w-[241px] text-[#194BF0] dark:text-[#4A90E2] mr-1 mb-3"
+              >
+                ۸,۵۰۰,۰۰۰
+              </h3>
+              <h3
+                class="font-estedad-light text-[12px] w-[27px] mb-3 text-[#757575] dark:text-gray-300"
+              >
+                روزانه
+              </h3>
+            </div>
+            <div
+              class="w-full h-[44px] flex bg-[#F3F3F3] dark:bg-gray-700 rounded-[8px] p-3.5"
+            >
+              <h3
+                class="font-estedad-regular text-[12px] w-[60px] mb-3 text-[#757575] dark:text-gray-300"
+              >
+                از ۱ تا ۳۰ روز:
+              </h3>
+              <h3
+                class="font-estedad-medium text-[16px] w-[241px] text-[#194BF0] dark:text-[#4A90E2] mr-1 mb-3"
+              >
+                ۸,۵۰۰,۰۰۰
+              </h3>
+              <h3
+                class="font-estedad-light text-[12px] w-[27px] mb-3 text-[#757575] dark:text-gray-300"
+              >
+                ماهانه
+              </h3>
+            </div>
+            <div
+              class="border-t-1 border-t-[#D7D7D7] flex justify-between items-centerw-[full] mt-3"
+            >
+              <h3
+                class="font-estedad-regular text-[12px] w-[65] mt-1 text-black dark:text-gray-300"
+              >
+                مبلغ ضمانت:
+              </h3>
+              <h3
+                class="font-estedad-medium text-[12px] w-[85] mt-1 text-black dark:text-gray-200"
+              >
+                ۸۰ میلیون تومان
+              </h3>
+            </div>
+            <a
+              href="#"
+              class="w-full bg-[#194BF0] rounded-[8px] text-white font-estedad-medium text-[14px] flex items-center justify-center mt-2 px-16 py-2"
+              >درخواست رزرو</a
+            >
+          </div>
+        </div>
+      </div>
+      <!-- #endregion car rent-card -->
+      <!-- #region how-to-reserve-car -->
+      <div class="mt-20">
+        <div class="text-center">
+          <h2
+            class="text-[24px] font-estedad-light text-[#757575] dark:text-gray-400 mb-5"
+          >
+            چگونه در وبسایت
+          </h2>
+          <h2
+            class="text-[34px] font-estedad-bold text-[#494949] dark:text-gray-200"
+          >
+            رزرو خودرو در <span class="text-[#D79C10]">اتورنت</span>
+          </h2>
+        </div>
+      </div>
+
+      <div
+        class="w-full max-w-[1224px] mx-auto mt-12 grid grid-cols-1 gap-6 sm:gap-8 lg:gap-8 px-4 sm:px-6 lg:px-0 lg:grid-cols-3 items-start"
+      >
+        <div
+          class="flex flex-col text-right w-full max-w-md mx-auto gap-4 lg:max-w-none lg:gap-4 lg:col-start-1 lg:row-start-1"
+        >
+          <span
+            class="text-[80px] font-estedad-bold text-[#D0D0FF] leading-none"
+            >۱</span
+          >
+          <div class="flex items-center gap-3">
+            <img
+              src="./public/images/htrc/htrc-image2.jpg"
+              alt="car"
+              class="w-[80px] h-[80px] rounded-2xl"
+            />
+            <div>
+              <h3
+                class="text-[24px] font-estedad-bold text-gray-800 dark:text-gray-200 text-nowrap"
+              >
+                <span class="text-[#D79C10]">خودروی </span>خود را انتخاب کنید.
+              </h3>
+              <p
+                class="font-estedad-medium text-[16px] text-gray-500 dark:text-gray-400"
+              >
+                خودروی مورد نظر خود را از بین خودروهای موجود انتخاب کنید.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="flex flex-col text-right w-full max-w-md mx-auto gap-4 lg:max-w-none lg:gap-4 lg:col-start-3 lg:row-start-1"
+        >
+          <span
+            class="text-[80px] font-estedad-bold text-[#D0D0FF] leading-none text-left"
+            >۲</span
+          >
+          <div class="flex flex-row-reverse items-center gap-3">
+            <img
+              src="./public/images/htrc/htrc-image4.jpg"
+              alt="calendar"
+              class="w-[80px] h-[80px] rounded-2xl"
+            />
+            <div>
+              <h3
+                class="text-[24px] font-estedad-bold text-gray-800 dark:text-gray-200 text-nowrap"
+              >
+                <span class="text-[#D79C10]">تاریخ </span>تحویل را تعیین کنید.
+              </h3>
+              <p
+                class="font-estedad-medium text-[16px] text-gray-500 dark:text-gray-400"
+              >
+                تاریخ موردنظر خود را از تقویم انتخاب و رزرو کنید.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="hidden lg:flex flex-col items-center mx-auto my-0 lg:col-start-2 lg:row-span-2"
+        >
+          <div
+            class="w-[47px] h-[100px] lg:h-[135px] bg-[#FDB713] -mb-16 lg:-mb-20"
+          ></div>
+          <img
+            src="./public/images/htrc/htrc-image1.png"
+            alt="car"
+            class="max-w-[250px] md:max-w-[300px] lg:max-w-[400px] mx-auto relative z-10"
+          />
+          <div class="w-[47px] h-[100px] lg:h-[135px] bg-[#FDB713]"></div>
+        </div>
+        <div
+          class="flex flex-col text-right w-full max-w-md mx-auto gap-4 lg:max-w-none lg:gap-4 lg:col-start-1 lg:row-start-2"
+        >
+          <span
+            class="text-[80px] font-estedad-bold text-[#D0D0FF] leading-none"
+            >۳</span
+          >
+          <div class="flex items-center gap-3">
+            <img
+              src="./public/images/htrc/htrc-image3.jpg"
+              alt="calendar"
+              class="w-[80px] h-[80px] rounded-2xl"
+            />
+            <div>
+              <h3
+                class="text-[24px] font-estedad-bold text-gray-800 dark:text-gray-200 text-nowrap"
+              >
+                <span class="text-[#D79C10]">هزینه </span>اجاره را پرداخت کنید.
+              </h3>
+              <p
+                class="font-estedad-medium text-[16px] text-gray-500 dark:text-gray-400"
+              >
+                می‌توانید از طریق کیف پول آنلاین یا کارت‌های عضو شبکه شتاب هزینه
+                اجاره را پرداخت کنید.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="flex flex-col text-right w-full max-w-md mx-auto gap-4 lg:max-w-none lg:gap-4 lg:col-start-3 lg:row-start-2"
+        >
+          <span
+            class="text-[80px] font-estedad-bold text-[#D0D0FF] leading-none text-left"
+            >۴</span
+          >
+          <div class="flex flex-row-reverse items-center gap-3">
+            <img
+              src="./public/images/htrc/htrc-image5.jpg"
+              alt="key"
+              class="w-[80px] h-[80px] rounded-2xl"
+            />
+            <div>
+              <h3
+                class="text-[24px] font-estedad-bold text-gray-800 dark:text-gray-200 text-nowrap"
+              >
+                <span class="text-[#D79C10]">خودرو </span>را دریافت کنید.
+              </h3>
+              <p
+                class="font-estedad-medium text-[16px] text-gray-500 dark:text-gray-400"
+              >
+                در زمان و مکان تعیین‌شده، خودرو را تحویل بگیرید.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- #endregion how-to-reserve-car -->
+      <!-- #region FAQ -->
+      <div class="mt-20">
+        <div class="text-center">
+          <h2
+            class="text-[24px] font-estedad-light text-[#757575] dark:text-gray-400 mb-5"
+          >
+            پر تکرارترین سؤالاتی که پرسیدید
+          </h2>
+        </div>
+        <div class="text-center">
+          <h2
+            class="text-[34px] font-estedad-bold text-[#494949] dark:text-gray-200"
+          >
+            سوالات <span class="text-[#D79C10]">متداول</span>
+          </h2>
+        </div>
+      </div>
+      <div
+        class="w-full max-w-[1224px] mx-auto mt-10 px-4 sm:px-6 lg:px-0 flex flex-col lg:flex-row-reverse gap-6 lg:gap-3"
+      >
+        <div class="w-full lg:w-[392px] flex justify-center lg:justify-start">
+          <img
+            src="./public/images/faq/faq-image1.jpg"
+            alt="a thinking man"
+            class="w-full max-w-[392px] h-auto lg:h-[473.5px] rounded-[16px]"
+          />
+        </div>
+        <div class="w-full lg:w-[808px] overflow-hidden">
+          <div
+            class="border border-[#D7D7D7] dark:border-gray-600 rounded-[16px] bg-white dark:bg-gray-800 mb-3"
+          >
+            <button
+              class="w-full flex justify-start items-center p-4 text-right gap-2 accordion-btn"
+            >
+              <img
+                src="./public/images/svg/see-more-faq.svg"
+                alt="باز کردن"
+                class="w-5 h-5 accordion-icon mr-2"
+              />
+              <span
+                class="text-[16px] font-estedad-regular mr-2.5 text-black dark:text-gray-200"
+              >
+                در صورت بروز نقص فنی برای خودرو چه اتفاقی می افتد؟
+              </span>
+            </button>
+            <div
+              class="accordion-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out text-[14px] text-gray-600"
+            >
+              <p
+                class="p-4 mr-2.5 text-[14px] font-estedad-light text-[#757575] dark:text-gray-300"
+              >
+                اگر عیب از خود خودرو باشد (و شما مقصر نباشید) معمولاً سایت یا
+                شرکت اجاره‌دهنده موظف به رفع مشکل یا تعویض خودروست. اگر خطا از
+                سمت راننده باشد (مثل بی‌احتیاطی یا استفاده اشتباه)، مسئولیت و
+                هزینه‌ها به عهده شما خواهد بود.
+              </p>
+            </div>
+          </div>
+          <div
+            class="border border-[#D7D7D7] dark:border-gray-600 rounded-[16px] bg-white dark:bg-gray-800 mb-3"
+          >
+            <button
+              class="w-full flex justify-start items-center p-4 text-right gap-2 accordion-btn"
+            >
+              <img
+                src="./public/images/svg/see-more-faq.svg"
+                alt="باز کردن"
+                class="w-5 h-5 accordion-icon mr-2"
+              />
+              <span
+                class="text-[16px] font-estedad-regular mr-2.5 text-black dark:text-gray-200"
+              >
+                هزینه بنزین و کارواش در خودروهای اجاره ای به عهده کیست؟
+              </span>
+            </button>
+            <div
+              class="accordion-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out text-[14px] text-gray-600"
+            >
+              <p
+                class="p-4 mr-2.5 text-[14px] font-estedad-light text-[#757575] dark:text-gray-300"
+              >
+                در زمان اجاره خودرو بدون راننده خودروها کارواش شده و با باک
+                بنزین پر تحویل مشتریان عزیز می گردد. در زمان استرداد خودرو در
+                صورتی که خودرو به کارواش نیاز داشته و یا خودرو دارای کسر سوخت
+                باشد هزینه آن بر عهده مشتری می باشد.
+              </p>
+            </div>
+          </div>
+          <div
+            class="border border-[#D7D7D7] dark:border-gray-600 rounded-[16px] bg-white dark:bg-gray-800 mb-3"
+          >
+            <button
+              class="w-full flex justify-start items-center p-4 text-right gap-2 accordion-btn"
+            >
+              <img
+                src="./public/images/svg/see-more-faq.svg"
+                alt="باز کردن"
+                class="w-5 h-5 accordion-icon mr-2"
+              />
+              <span
+                class="text-[16px] font-estedad-regular mr-2.5 text-black dark:text-gray-200"
+              >
+                آیا ماشین های اتورنت دارای بیمه هستند؟
+              </span>
+            </button>
+            <div
+              class="accordion-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out text-[14px] text-gray-600"
+            >
+              <p
+                class="p-4 mr-2.5 text-[14px] font-estedad-light text-[#757575] dark:text-gray-300"
+              >
+                بیمه شخص ثالث همیشه وجود دارد. بیمه بدنه معمولاً وجود دارد اما
+                باید در قرارداد چک کنی. بیمه تکمیلی (برای کاهش مسئولیت مالی
+                مستأجر) اختیاری است و می‌تواند با پرداخت مبلغ اضافه فعال شود.
+              </p>
+            </div>
+          </div>
+          <div
+            class="border border-[#D7D7D7] dark:border-gray-600 rounded-[16px] bg-white dark:bg-gray-800 mb-3"
+          >
+            <button
+              class="w-full flex justify-start items-center p-4 text-right gap-2 accordion-btn"
+            >
+              <img
+                src="./public/images/svg/see-more-faq.svg"
+                alt="باز کردن"
+                class="w-5 h-5 accordion-icon mr-2"
+              />
+              <span
+                class="text-[16px] font-estedad-regular mr-2.5 text-black dark:text-gray-200"
+              >
+                آیا می‌توانم خودرو را در شهر دیگری تحویل دهم؟
+              </span>
+            </button>
+            <div
+              class="accordion-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out text-[14px] text-gray-600"
+            >
+              <p
+                class="p-4 mr-2.5 text-[14px] font-estedad-light text-[#757575] dark:text-gray-300"
+              >
+                بله، امکان تحویل خودرو در شهرهای مختلف وجود دارد. هزینه این
+                سرویس بسته به مسافت و مقصد متفاوت است. برای اطلاعات بیشتر با
+                پشتیبانی تماس بگیرید.
+              </p>
+            </div>
+          </div>
+          <div
+            class="border border-[#D7D7D7] dark:border-gray-600 rounded-[16px] bg-white dark:bg-gray-800 mb-3"
+          >
+            <button
+              class="w-full flex justify-start items-center p-4 text-right gap-2 accordion-btn"
+            >
+              <img
+                src="./public/images/svg/see-more-faq.svg"
+                alt="باز کردن"
+                class="w-5 h-5 accordion-icon mr-2"
+              />
+              <span
+                class="text-[16px] font-estedad-regular mr-2.5 text-black dark:text-gray-200"
+              >
+                چه مدارکی برای اجاره خودرو نیاز است؟
+              </span>
+            </button>
+            <div
+              class="accordion-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out text-[14px] text-gray-600"
+            >
+              <p
+                class="p-4 mr-2.5 text-[14px] font-estedad-light text-[#757575] dark:text-gray-300"
+              >
+                مدارک مورد نیاز شامل کارت ملی، گواهینامه معتبر، چک ضمانت یا سفته
+                و یک سند ملکی به عنوان وثیقه می‌باشد. در برخی موارد امکان
+                استفاده از ضامن نیز وجود دارد.
+              </p>
+            </div>
+          </div>
+          <div
+            class="border border-[#D7D7D7] dark:border-gray-600 rounded-[16px] bg-white dark:bg-gray-800 mb-3"
+          >
+            <button
+              class="w-full flex justify-start items-center p-4 text-right gap-2 accordion-btn"
+            >
+              <img
+                src="./public/images/svg/see-more-faq.svg"
+                alt="باز کردن"
+                class="w-5 h-5 accordion-icon mr-2"
+              />
+              <span
+                class="text-[16px] font-estedad-regular mr-2.5 text-black dark:text-gray-200"
+              >
+                آیا بیمه خودرو در قیمت اجاره لحاظ شده است؟
+              </span>
+            </button>
+            <div
+              class="accordion-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out text-[14px] text-gray-600"
+            >
+              <p
+                class="p-4 mr-2.5 text-[14px] font-estedad-light text-[#757575] dark:text-gray-300"
+              >
+                بله، تمامی خودروها دارای بیمه شخص ثالث هستند. همچنین می‌توانید
+                بیمه بدنه را با پرداخت هزینه اضافی دریافت کنید تا از پوشش
+                کامل‌تری برخوردار شوید.
+              </p>
+            </div>
+          </div>
+          <div
+            class="border border-[#D7D7D7] dark:border-gray-600 rounded-[16px] bg-white dark:bg-gray-800 mb-3"
+          >
+            <button
+              class="w-full flex justify-start items-center p-4 text-right gap-2 accordion-btn"
+            >
+              <img
+                src="./public/images/svg/see-more-faq.svg"
+                alt="باز کردن"
+                class="w-5 h-5 accordion-icon mr-2"
+              />
+              <span
+                class="text-[16px] font-estedad-regular mr-2.5 text-black dark:text-gray-200"
+              >
+                آیا امکان لغو رزرو وجود دارد؟
+              </span>
+            </button>
+            <div
+              class="accordion-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out text-[14px] text-gray-600"
+            >
+              <p
+                class="p-4 mr-2.5 text-[14px] font-estedad-light text-[#757575] dark:text-gray-300"
+              >
+                بله، امکان لغو رزرو تا 24 ساعت قبل از زمان تحویل خودرو بدون هیچ
+                هزینه‌ای وجود دارد. لغو در کمتر از 24 ساعت مشمول کسر 20 درصد از
+                مبلغ پرداختی خواهد بود.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- #endregion FAQ -->
+      <!-- #region Customer reviews -->
+      <div class="mt-23">
+        <div class="text-center">
+          <h2
+            class="text-[24px] font-estedad-light text-[#757575] dark:text-gray-400 mb-5"
+          >
+            آنچه مشتریان ما درموردمان گفته‌اند.
+          </h2>
+        </div>
+        <div class="text-center mb-5">
+          <h2
+            class="text-[34px] font-estedad-bold text-[#494949] dark:text-gray-200"
+          >
+            نظرات <span class="text-[#D79C10]">مشتریان</span>
+          </h2>
+        </div>
+      </div>
+      <div
+        class="w-full lg:w-[1224px] h-auto lg:h-[391px] bg-white dark:bg-gray-800 border-[1px] border-[#D7D7D7] dark:border-gray-600 rounded-[16px] mx-auto p-5"
+      >
+        <div class="p-2">
+          <img
+            src="./public/images/cr/cr-image1.jpg"
+            alt="customer"
+            class="w-[100px] h-[100px] sm:w-[120px] sm:h-[120px] lg:w-[136px] lg:h-[136px] rounded-full border-[5px] border-[#194BF0] mb-2 mx-auto"
+          />
+          <h2
+            class="text-center font-estedad-regular text-[14px] sm:text-[16px] mb-2 text-[#494949] dark:text-gray-200"
+          >
+            اولدوز بهاور
+          </h2>
+          <img
+            src="./public/images/cr/cr-image2.png"
+            alt="star"
+            class="mb-6 lg:mb-20 mx-auto"
+          />
+          <div class="w-full lg:w-[776px] mx-auto">
+            <p
+              class="font-estedad-light text-[13px] sm:text-[14px] lg:-mt-3 text-center leading-6 text-[#757575] dark:text-gray-300"
+            >
+              اولین بار بود که برای مسافرت ماشین اجاره می‌کردم و به دنبال یک
+              شرکت با سابقه و مطمئن می‌گشتم! بدون هیچ شکی میگم، اتو رنت تو کار
+              خودش بهترینه! پشتیبانی عالی، هزینه بسیار مناسب، آسان بودن روند
+              اجاره و رزرو؛ هرچی بگم کم گفتم! حتماً دفعه بعد هم برای اجاره ماشین
+              به سراغشون میام.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div
+        class="w-full lg:w-[1224px] flex flex-col sm:flex-row sm:flex-wrap lg:flex-nowrap mx-auto gap-5 mt-5"
+      >
+        <div
+          class="bg-[#FDB713] w-full sm:w-[48%] lg:w-[288px] h-auto sm:h-[96px] border-[1px] border-[#D7D7D7] rounded-[16px] mx-auto"
+        >
+          <div class="flex items-center p-4 gap-3">
+            <img
+              src="./public/images/cr/cr-image1.jpg"
+              alt="customer"
+              class="w-[64px] h-[64px] rounded-full"
+            />
+            <div>
+              <h2 class="font-estedad-medium text-[15px] sm:text-[16px] mb-1.5">
+                اولدوز بهاور
+              </h2>
+              <h3 class="font-estedad-regular text-[13px] sm:text-[14px]">
+                ۲۷ دی ماه ۱۳۸۰
+              </h3>
+            </div>
+          </div>
+        </div>
+        <a
+          href="#"
+          class="bg-white dark:bg-gray-800 w-full sm:w-[48%] lg:w-[288px] h-auto sm:h-[96px] border-[1px] border-[#D7D7D7] dark:border-gray-600 rounded-[16px] mx-auto"
+        >
+          <div class="flex items-center p-4 gap-3">
+            <img
+              src="./public/images/cr/cr-image3.jpg"
+              alt="customer"
+              class="w-[64px] h-[64px] rounded-full"
+            />
+            <div>
+              <h2
+                class="font-estedad-medium text-[15px] sm:text-[16px] mb-1.5 text-[#494949] dark:text-gray-200"
+              >
+                محمدجواد امینی
+              </h2>
+              <h3
+                class="font-estedad-regular text-[13px] sm:text-[14px] text-[#757575] dark:text-gray-400"
+              >
+                ۲۷ دی ماه ۱۳۸۰
+              </h3>
+            </div>
+          </div>
+        </a>
+        <a
+          href="#"
+          class="bg-white dark:bg-gray-800 w-full sm:w-[48%] lg:w-[288px] h-auto sm:h-[96px] border-[1px] border-[#D7D7D7] dark:border-gray-600 rounded-[16px] mx-auto"
+        >
+          <div class="flex items-center p-4 gap-3">
+            <img
+              src="./public/images/cr/cr-image4.png"
+              alt="customer"
+              class="w-[64px] h-[64px] rounded-full"
+            />
+            <div>
+              <h2
+                class="font-estedad-medium text-[15px] sm:text-[16px] mb-1.5 text-[#494949] dark:text-gray-200"
+              >
+                فرزانه حیدری
+              </h2>
+              <h3
+                class="font-estedad-regular text-[13px] sm:text-[14px] text-[#757575] dark:text-gray-400"
+              >
+                ۲۷ دی ماه ۱۳۸۰
+              </h3>
+            </div>
+          </div>
+        </a>
+        <a
+          href="#"
+          class="bg-white dark:bg-gray-800 w-full sm:w-[48%] lg:w-[288px] h-auto sm:h-[96px] border-[1px] border-[#D7D7D7] dark:border-gray-600 rounded-[16px] mx-auto"
+        >
+          <div class="flex items-center p-4 gap-3">
+            <img
+              src="./public/images/cr/cr-image5.png"
+              alt="customer"
+              class="w-[64px] h-[64px] rounded-full"
+            />
+            <div>
+              <h2
+                class="font-estedad-medium text-[15px] sm:text-[16px] mb-1.5 text-[#494949] dark:text-gray-200"
+              >
+                فاطمه ابراهیمی‌فر
+              </h2>
+              <h3
+                class="font-estedad-regular text-[13px] sm:text-[14px] text-[#757575] dark:text-gray-400"
+              >
+                ۲۷ دی ماه ۱۳۸۰
+              </h3>
+            </div>
+          </div>
+        </a>
+      </div>
+      <!-- #endregion Customer reviews -->
+      <!-- #region blog -->
+      <div class="text-center relative w-full mt-20">
+        <div class="text-center">
+          <h2
+            class="text-[24px] font-estedad-light text-[#757575] dark:text-gray-400 mb-5"
+          >
+            مقالات ما
+          </h2>
+        </div>
+        <div class="text-center mb-5">
+          <h2
+            class="text-[34px] font-estedad-bold text-[#494949] dark:text-gray-200"
+          >
+            مجله <span class="text-[#D79C10]">خودرو</span>
+          </h2>
+        </div>
+        <div class="absolute left-43 top-1/2 -translate-y-1/2 hidden lg:block">
+          <a href="./blog.html" class="flex justify-center items-center">
+            <h2 class="font-estedad-medium text-[18px] text-[#194BF0]">
+              مشاهده همه
+            </h2>
+            <img
+              src="./public/images/svg/arrow-left-card.svg"
+              alt="arrow-left"
+            />
+          </a>
+        </div>
+        <div class="mt-6 block lg:hidden">
+          <a href="./blog.html" class="flex justify-center items-center">
+            <h2 class="font-estedad-medium text-[16px] text-[#194BF0]">
+              مشاهده همه
+            </h2>
+            <img
+              src="./public/images/svg/arrow-left-card.svg"
+              alt="arrow-left"
+              class="w-4 h-4"
+            />
+          </a>
+        </div>
+      </div>
+      <div
+        class="w-full max-w-[1224px] mx-auto flex flex-wrap justify-center gap-[18px] md:mt-3 sm:mt-3"
+      >
+        <a
+          href="#"
+          class="w-[391px] h-[370px] bg-white dark:bg-gray-800 rounded-[16px] border border-[#D7D7D7] dark:border-gray-600 p-4"
+        >
+          <div>
+            <img
+              src="./public/images/blog/blog-image1.jpg"
+              alt="lexus"
+              class="rounded-[12px] mb-3 w-full h-[200px] object-cover"
+            />
+            <h2
+              class="font-estedad-medium text-[16px] mb-4 text-black dark:text-gray-200"
+            >
+              روش های مختلف برای اجاره خودرو
+            </h2>
+            <p
+              class="font-estedad-regular text-[12px] text-[#757575] dark:text-gray-400 mb-4"
+            >
+              امروزه با تغییراتی که در سبک زندگی مردم و شرایط اقتصادی جوامع به
+              وجود آمده است نیازهای افراد و نحوه دسترسی به آنها نیز دچار تحولاتی
+              شده است.
+            </p>
+            <div class="flex justify-start items-center gap-3">
+              <span class="flex justify-start items-center gap-1.5">
+                <img src="./public/images/svg/clock.svg" alt="clock" />
+                <h2
+                  class="font-estedad-regular text-[14px] text-[#757575] dark:text-gray-400"
+                >
+                  ۳ دقیقه
+                </h2>
+              </span>
+              <span class="flex justify-start items-center gap-1.5">
+                <img src="./public/images/svg/eye.svg" alt="eye" />
+                <h2
+                  class="font-estedad-regular text-[14px] text-[#757575] dark:text-gray-400"
+                >
+                  ۱۲۱۳
+                </h2>
+              </span>
+            </div>
+          </div>
+        </a>
+        <a
+          href="#"
+          class="w-[391px] h-[370px] bg-white dark:bg-gray-800 rounded-[16px] border border-[#D7D7D7] dark:border-gray-600 p-4"
+        >
+          <div>
+            <img
+              src="./public/images/blog/blog-image2.jpg"
+              alt="chevrolet"
+              class="rounded-[12px] mb-3 w-full h-[200px] object-cover"
+            />
+            <h2
+              class="font-estedad-medium text-[16px] mb-4 text-black dark:text-gray-200"
+            >
+              روش های مختلف برای اجاره خودرو
+            </h2>
+            <p
+              class="font-estedad-regular text-[12px] text-[#757575] dark:text-gray-400 mb-4"
+            >
+              امروزه با تغییراتی که در سبک زندگی مردم و شرایط اقتصادی جوامع به
+              وجود آمده است نیازهای افراد و نحوه دسترسی به آنها نیز دچار تحولاتی
+              شده است.
+            </p>
+            <div class="flex justify-start items-center gap-3">
+              <span class="flex justify-start items-center gap-1.5">
+                <img src="./public/images/svg/clock.svg" alt="clock" />
+                <h2
+                  class="font-estedad-regular text-[14px] text-[#757575] dark:text-gray-400"
+                >
+                  ۳ دقیقه
+                </h2>
+              </span>
+              <span class="flex justify-start items-center gap-1.5">
+                <img src="./public/images/svg/eye.svg" alt="eye" />
+                <h2
+                  class="font-estedad-regular text-[14px] text-[#757575] dark:text-gray-400"
+                >
+                  ۱۲۱۳
+                </h2>
+              </span>
+            </div>
+          </div>
+        </a>
+        <a
+          href="#"
+          class="w-[391px] h-[370px] bg-white dark:bg-gray-800 rounded-[16px] border border-[#D7D7D7] dark:border-gray-600 p-4 sm:mx-auto lg:mx-0"
+        >
+          <div>
+            <img
+              src="./public/images/blog/blog-image3.jpg"
+              alt="jeep"
+              class="rounded-[12px] mb-3 w-full h-[200px] object-cover"
+            />
+            <h2
+              class="font-estedad-medium text-[16px] mb-4 text-black dark:text-gray-200"
+            >
+              روش های مختلف برای اجاره خودرو
+            </h2>
+            <p
+              class="font-estedad-regular text-[12px] text-[#757575] dark:text-gray-400 mb-4"
+            >
+              امروزه با تغییراتی که در سبک زندگی مردم و شرایط اقتصادی جوامع به
+              وجود آمده است نیازهای افراد و نحوه دسترسی به آنها نیز دچار تحولاتی
+              شده است.
+            </p>
+            <div class="flex justify-start items-center gap-3">
+              <span class="flex justify-start items-center gap-1.5">
+                <img src="./public/images/svg/clock.svg" alt="clock" />
+                <h2
+                  class="font-estedad-regular text-[14px] text-[#757575] dark:text-gray-400"
+                >
+                  ۳ دقیقه
+                </h2>
+              </span>
+              <span class="flex justify-start items-center gap-1.5">
+                <img src="./public/images/svg/eye.svg" alt="eye" />
+                <h2
+                  class="font-estedad-regular text-[14px] text-[#757575] dark:text-gray-400"
+                >
+                  ۱۲۱۳
+                </h2>
+              </span>
+            </div>
+          </div>
+        </a>
+      </div>
+      <!-- #endregion blog -->
+      <!-- #region footer -->
+      <div
+        class="w-full max-w-[1199px] h-auto lg:h-[432px] rounded-[16px] bg-[#1E1E1EE5] dark:bg-gray-800 border-2 border-transparent dark:border-gray-600 shadow-[#000000]/35 mx-auto px-[24px] py-[56px] mt-20"
+      >
+        <div
+          class="flex flex-col lg:flex-row md:flex-row w-full max-w-[1120px] justify-between items-center mx-auto border border-[#868686] dark:border-gray-600 rounded-[16px] p-4 gap-6 lg:gap-0"
+        >
+          <div
+            class="flex flex-col lg:flex-row items-center justify-center w-full lg:w-[373px] gap-2 lg:border-l border-l-[#868686] dark:border-l-gray-600"
+          >
+            <img src="./public/images/svg/phone-footer.svg" alt="phone" />
+            <div>
+              <h2
+                class="font-estedad-regular text-[16px] text-white text-center mb-2"
+              >
+                ارتباط با ما
+              </h2>
+              <h3
+                class="font-estedad-regular text-[16px] text-white text-center"
+              >
+                0912-2132654
+              </h3>
+            </div>
+          </div>
+
+          <div
+            class="flex flex-col lg:flex-row items-center justify-center w-full lg:w-[373px] gap-2 lg:border-l border-l-[#868686] dark:border-l-gray-600"
+          >
+            <img src="./public/images/svg/envelope-footer.svg" alt="envelope" />
+            <div>
+              <h2
+                class="font-estedad-regular text-[16px] text-white text-center mb-2"
+              >
+                ایمیل
+              </h2>
+              <h3
+                class="font-estedad-regular text-[16px] text-white text-center"
+              >
+                autorent@info.com
+              </h3>
+            </div>
+          </div>
+
+          <div
+            class="flex flex-col lg:flex-row items-center justify-center w-full lg:w-[373px] gap-2"
+          >
+            <img src="./public/images/svg/address-footer.svg" alt="map" />
+            <div>
+              <h2
+                class="font-estedad-regular text-[16px] text-white text-center mb-2"
+              >
+                آدرس
+              </h2>
+              <h3
+                class="font-estedad-regular text-[16px] text-white text-center"
+              >
+                تهران- خ شادمان
+              </h3>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div
+            class="flex flex-col md:flex-row lg:flex-row justify-between border-b-[1px] border-b-[#868686] p-[16px] gap-8"
+          >
+            <div class="w-full md:w-[407px] p-4 text-center md:text-right">
+              <img
+                src="./public/images/footer/footer-logo.png"
+                alt="auto rent"
+                class="mb-4 mx-auto md:mx-0"
+              />
+              <p class="font-estedad-regular text-[14px] text-white">
+                اتورنت با رویکرد اعتماد به مشتری، با در اختیار داشتن بزرگترین
+                ناوگان خودرویی از انواع خودروهای صفر کیلومتر، اقتصادی تا تجاری
+                در سراسر کشور ایران آماده خدمت‌رسانی است.
+              </p>
+            </div>
+
+            <div
+              class="p-[16px] text-center md:text-right text-nowrap flex flex-col gap-6"
+            >
+              <a href="#"
+                ><h3 class="font-estedad-medium text-[14px] text-white">
+                  دسترسی آسان
+                </h3></a
+              >
+              <a href="#"
+                ><h3 class="font-estedad-medium text-[14px] text-white">
+                  سوالات متداول
+                </h3></a
+              >
+              <a href="./contact-us.html"
+                ><h3 class="font-estedad-medium text-[14px] text-white">
+                  تماس با ما
+                </h3></a
+              >
+              <a href="./about.html"
+                ><h3 class="font-estedad-medium text-[14px] text-white">
+                  درباره ما
+                </h3></a
+              >
+            </div>
+
+            <div
+              class="w-full md:w-1/3 mx-auto md:mx-0 mt-4 md:mt-15 text-center md:text-right"
+            >
+              <h3 class="font-estedad-semibold text-[16px] text-white mb-3">
+                خبرنامه
+              </h3>
+
+              <div
+                class="flex w-full h-[40px] border border-[#868686] rounded-[5px] p-1 gap-2"
+              >
+                <input
+                  type="email"
+                  placeholder="ایمیل خود را وارد کنید"
+                  class="flex-1 min-w-0 outline-none font-estedad-regular text-[12px] text-[#C2C2C2] bg-transparent px-2"
+                />
+                <a
+                  href="#"
+                  class="bg-[#FDB713] text-[#212121] font-estedad-semibold text-[14px] min-w-[66px] h-[32px] rounded-[6px] flex items-center justify-center"
+                >
+                  ارسال
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="flex flex-col md:flex-row justify-center items-center gap-2 p-4 text-center"
+          >
+            <img src="./public/images/svg/cc.svg" alt="cc" />
+            <p class="font-estedad-medium text-[14px] text-[#9A9A9A]">
+              تمامی حقوق این وبسایت متعلق به اتورنت می‌باشد
+            </p>
+          </div>
+        </div>
+      </div>
+      <!-- #endregion footer -->
+    </main>
+    <!-- #endregion website -->
+    <!-- #region menu -->
+    <script>
+      const menuToggle = document.getElementById("menu-toggle");
+      const mobileMenu = document.getElementById("mobile-menu");
+
+      menuToggle.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+        mobileMenu.classList.toggle("flex");
+      });
+    </script>
+    <!-- #endregion menu -->
+    <!-- #region faq -->
+    <script>
+      document.querySelectorAll(".accordion-btn").forEach((button) => {
+        button.addEventListener("click", () => {
+          const content = button.nextElementSibling;
+          const icon = button.querySelector(".accordion-icon");
+          document.querySelectorAll(".accordion-content").forEach((c) => {
+            if (c !== content) {
+              c.style.maxHeight = null;
+              const otherIcon =
+                c.previousElementSibling.querySelector(".accordion-icon");
+              otherIcon.src = "./public/images/svg/see-more-faq.svg";
+            }
+          });
+          if (content.style.maxHeight) {
+            content.style.maxHeight = null;
+            icon.src = "./public/images/svg/see-more-faq.svg";
+          } else {
+            content.style.maxHeight = content.scrollHeight + "px";
+            icon.src = "./public/images/svg/see-less-faq.svg";
+          }
+        });
+      });
+    </script>
+    <!-- #endregion faq -->
+  </body>
+</html>

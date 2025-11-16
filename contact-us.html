@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>auto rent</title>
+    <link href="./src/css/output.css" rel="stylesheet" />
+  </head>
+  <body class="bg-[#f4f4f4] dark:bg-gray-900">
+    <!-- #region wrapper -->
+    <main class="w-full bg-[#f4f4f4] dark:bg-gray-900 max-w-[1440px] mx-auto">
+      <!-- #region header -->
+      <header
+        class="w-full lg:max-w-[1224px] h-[96px] bg-white dark:bg-gray-800 rounded-b-[16px] flex items-center justify-between px-6 lg:px-8 fixed top-0 z-20 lg:left-0 lg:right-0 mx-auto"
+      >
+        <a href="./index.html">
+          <img
+            src="./public/images/header/Logo.png"
+            alt="auto rent logo"
+            class="w-[125px] md:w-[151px] h-[50px] md:h-[59px] object-cover"
+          />
+        </a>
+        <div class="hidden lg:flex items-center gap-[40px]">
+          <nav class="flex gap-[40px] items-center justify-center">
+            <a
+              href="./List-of-rental-cars.html"
+              class="font-estedad-medium text-base text-gray-800 dark:text-gray-200 hover:text-primary transition"
+              >رزرو خودرو</a
+            >
+            <a
+              href="#"
+              class="font-estedad-medium text-base text-gray-800 dark:text-gray-200 hover:text-primary transition"
+              >خدمات ما</a
+            >
+            <a
+              href="./blog.html"
+              class="font-estedad-medium text-base text-gray-800 dark:text-gray-200 hover:text-primary transition"
+              >بلاگ</a
+            >
+            <a
+              href="./about.html"
+              class="font-estedad-medium text-base text-gray-800 dark:text-gray-200 hover:text-primary transition"
+              >درباره ما</a
+            >
+            <a
+              href="./contact-us.html"
+              class="font-estedad-medium text-base text-gray-800 dark:text-gray-200 hover:text-primary transition"
+              >تماس با ما</a
+            >
+          </nav>
+          <button>
+            <img
+              src="./public/images/svg/search-header.svg"
+              alt="search"
+              class="w-[24px] h-[24px]"
+            />
+          </button>
+        </div>
+        <a
+          href="./login.html"
+          class="hidden lg:flex w-[122px] h-10 px-4 py-1 rounded-lg gap-[8px] items-center justify-center bg-[#194BF0] text-white font-estedad-medium text-[16px]"
+        >
+          ورود/ثبت‌نام
+        </a>
+        <div class="flex items-center gap-4 lg:hidden">
+          <button>
+            <img
+              src="./public/images/svg/search-header.svg"
+              alt="search"
+              class="w-[24px] h-[24px]"
+            />
+          </button>
+          <button id="menu-toggle" class="focus:outline-none">
+            <img
+              src="./public/images/svg/hamburger-menu.svg"
+              alt="hamburger menu"
+            />
+          </button>
+        </div>
+      </header>
+      <div
+        id="mobile-menu"
+        class="hidden fixed top-[96px] right-0 w-full bg-white dark:bg-gray-800 rounded-2xl shadow-lg flex-col items-start p-6 gap-4 lg:hidden z-20"
+      >
+        <a
+          href="./List-of-rental-cars.html"
+          class="font-estedad-medium text-base text-gray-800 dark:text-gray-200 hover:text-primary transition"
+          >رزرو خودرو</a
+        >
+        <a
+          href="#"
+          class="font-estedad-medium text-base text-gray-800 dark:text-gray-200 hover:text-primary transition"
+          >خدمات ما</a
+        >
+        <a
+          href="./blog.html"
+          class="font-estedad-medium text-base text-gray-800 dark:text-gray-200 hover:text-primary transition"
+          >بلاگ</a
+        >
+        <a
+          href="./about.html"
+          class="font-estedad-medium text-base text-gray-800 dark:text-gray-200 hover:text-primary transition"
+          >درباره ما</a
+        >
+        <a
+          href="./contact-us.html"
+          class="font-estedad-medium text-base text-gray-800 dark:text-gray-200 hover:text-primary transition"
+          >تماس با ما</a
+        >
+        <a
+          href="#"
+          class="w-full h-10 px-4 py-1 rounded-lg flex items-center justify-center bg-[#194BF0] text-white font-estedad-medium text-[16px]"
+        >
+          ورود/ثبت‌نام
+        </a>
+      </div>
+      <!-- #endregion header -->
+      <!-- #region hero -->
+      <section class="relative">
+        <div>
+          <img
+            src="./public/images/slide/slide2-image2.jpg"
+            alt="car"
+            class="w-full h-[250px] md:h-[350px] lg:h-[400px] object-cover"
+          />
+          <div class="absolute inset-0 bg-black/50"></div>
+        </div>
+        <div
+          class="absolute inset-0 z-10 flex items-center justify-center px-4 md:px-10"
+        >
+          <div class="mx-auto text-white">
+            <h2
+              class="text-yellow-400 text-[22px] sm:text-[28px] md:text-[36px] md:text-center lg:text-[44px] font-estedad-bold"
+            >
+              تماس با ما
+            </h2>
+          </div>
+        </div>
+      </section>
+      <!-- #endregion hero -->
+      <!-- #region location -->
+      <div
+        class="location hidden lg:flex w-full max-w-[1224px] lg:bg-[#FFFFFF] dark:lg:bg-gray-800 lg:border-[1px] lg:border-[#EDEDED] lg:rounded-[16px] lg:mx-auto lg:mt-[56px] lg:items-center lg:px-6 lg:py-6 gap-6"
+      >
+        <div class="location-right flex-1 lg:mr-[25px] space-y-6">
+          <div class="location-right-titr lg:w-full lg:h-[58px]">
+            <h4
+              class="lg:font-[estedad-regular] lg:text-[24px] lg:text-[#494949] dark:lg:text-gray-200"
+            >
+              ارتباط با دفتر مرکزی اتورنت
+            </h4>
+            <div
+              class="lg:w-[365px] lg:h-[1px] lg:bg-[#C2C2C2] lg:mt-[21px]"
+            ></div>
+          </div>
+          <div class="location-right-item lg:w-full">
+            <div
+              class="location-right-item-adress flex flex-wrap items-start gap-3"
+            >
+              <div class="loc-img lg:w-[24px] lg:h-[24px]">
+                <img src="./public/images/contact-us/location.svg" alt="" />
+              </div>
+              <div
+                class="loc-adress lg:font-[estedad-regular] lg:text-[#494949] lg:text-[20px]"
+              >
+                <p>آدرس :</p>
+              </div>
+              <div
+                class="adress lg:font-[estedad-regular] lg:text-[#9A9A9A] lg:text-[20px]"
+              >
+                <p>تهران، میدان آزادی، خیابان آزادی، خیابان شادمان، پلاک 23</p>
+              </div>
+            </div>
+            <div
+              class="location-right-item-phone flex flex-wrap items-start gap-3 lg:mt-[24px]"
+            >
+              <div class="loc-img lg:w-[24px] lg:h-[24px]">
+                <img src="./public/images/contact-us/location.svg" alt="" />
+              </div>
+              <div
+                class="loc-adress lg:font-[estedad-regular] lg:text-[#494949] lg:text-[20px]"
+              >
+                <p>شماره تماس:</p>
+              </div>
+              <div
+                class="adress lg:font-[estedad-regular] lg:text-[#9A9A9A] lg:text-[20px]"
+              >
+                <p>۰۲۱۶۶۵۵۲۵۸۹</p>
+              </div>
+            </div>
+            <div
+              class="location-right-item-email flex flex-wrap items-start gap-3 lg:mt-[24px]"
+            >
+              <div class="loc-img lg:w-[24px] lg:h-[24px]">
+                <img src="./public/images/contact-us/sms.svg" alt="" />
+              </div>
+              <div
+                class="loc-adress lg:font-[estedad-regular] lg:text-[#494949] lg:text-[20px]"
+              >
+                <p>ایمیل:</p>
+              </div>
+              <div
+                class="adress lg:font-[estedad-regular] lg:text-[#9A9A9A] lg:text-[20px]"
+              >
+                <p>info@AutoRent.com</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="location-left lg:w-[330px] w-full max-w-[330px] lg:h-[330px] lg:rounded-[4px] lg:border-[1px] lg:border-[#CBCBCB] flex-shrink-0 overflow-hidden"
+        >
+          <img
+            src="./images/contact-us/img-1.png"
+            alt=""
+            class="w-full h-full object-cover"
+          />
+        </div>
+      </div>
+      <!-- #endregion location -->
+      <!-- #region desktop_form -->
+      <div
+        class="send-text hidden lg:block w-full max-w-[1224px] bg-[#FFFFFF] dark:bg-gray-800 border border-[#EDEDED] mx-auto mt-[56px] rounded-[16px] px-6 py-6"
+      >
+        <div class="send-text-titr w-full max-w-[365px] mt-[32px] mr-[33px]">
+          <h4
+            class="font-[estedad-regular] text-[24px] text-[#494949] dark:text-gray-200"
+          >
+            ارسال پیام شما به مجموعه اتورنت
+          </h4>
+          <div class="w-full h-[1px] bg-[#C2C2C2] mt-[21px]"></div>
+        </div>
+
+        <div
+          class="send-text-form w-full max-w-[1155px] flex flex-col lg:flex-row items-start justify-between gap-8 mx-auto mt-[24px]"
+        >
+          <!-- Right Form -->
+          <div class="send-text-form-right flex-1">
+            <form class="w-full flex flex-col gap-4">
+              <div>
+                <label
+                  class="block text-[#AEAEAE] text-[15px] font-[estedad-medium] mb-1"
+                >
+                  نام و نام خانوادگی
+                </label>
+                <input
+                  name="fullname"
+                  type="text"
+                  placeholder="نام و نام خانوادگی خود را وارد کنید"
+                  class="w-full border-[2px] border-[#E0E0E0] rounded-[8px] px-3 py-2 text-[14px] font-[estedad-regular] text-[#AEAEAE] focus:outline-none"
+                />
+              </div>
+
+              <div>
+                <label
+                  class="block text-[#AEAEAE] text-[15px] font-[estedad-regular] mb-1"
+                >
+                  ایمیل
+                </label>
+                <input
+                  name="email"
+                  type="email"
+                  placeholder="ایمیل خود را وارد کنید"
+                  class="w-full border-[2px] border-[#E0E0E0] rounded-[8px] px-3 py-2 text-[14px] font-[estedad-regular] text-[#AEAEAE] focus:outline-none"
+                />
+              </div>
+
+              <div>
+                <label
+                  class="block text-[#AEAEAE] dark:text-gray-400 text-[15px] font-[estedad-medium] mb-1"
+                >
+                  شماره تماس
+                </label>
+                <input
+                  name="phone"
+                  type="tel"
+                  class="w-full border-[2px] border-[#E0E0E0] rounded-[8px] px-3 py-2 text-[14px] text-[#AEAEAE] font-[estedad-regular] focus:outline-none"
+                />
+              </div>
+            </form>
+          </div>
+
+          <!-- Left Form -->
+          <div class="send-text-form-left flex-1">
+            <div class="w-full max-w-md p-2">
+              <textarea
+                maxlength="20"
+                rows="4"
+                class="w-full p-3 border border-[#AEAEAE] rounded-md focus:outline-none resize-none"
+                placeholder="..."
+              ></textarea>
+
+              <button
+                class="w-full bg-blue-600 text-white py-2 px-4 rounded-md font-[estedad-regular] hover:bg-blue-700 transition duration-200 mt-3"
+              >
+                ارسال
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- #endregion desktop_form -->
+      <!-- #region mobile_form -->
+      <div
+        class="send-text-mobile block lg:hidden w-full bg-white dark:bg-gray-800 rounded-[12px] shadow p-4 mt-6"
+      >
+        <h4
+          class="text-[#494949] dark:text-gray-200 text-[20px] font-[estedad-bold] mb-4"
+        >
+          ارسال پیام شما به مجموعه اتورنت
+        </h4>
+
+        <form class="flex flex-col gap-3">
+          <input
+            type="text"
+            name="fullname"
+            placeholder="نام و نام خانوادگی"
+            class="w-full border border-[#E0E0E0] dark:border-gray-600 dark:bg-gray-700 dark:text-gray-200 rounded-[8px] px-3 py-2 text-[14px] font-[estedad-regular] focus:outline-none"
+          />
+
+          <input
+            type="email"
+            name="email"
+            placeholder="ایمیل"
+            class="w-full border border-[#E0E0E0] dark:border-gray-600 dark:bg-gray-700 dark:text-gray-200 rounded-[8px] px-3 py-2 text-[14px] font-[estedad-regular] focus:outline-none"
+          />
+
+          <input
+            type="tel"
+            name="phone"
+            placeholder="شماره تماس"
+            class="w-full border border-[#E0E0E0] dark:border-gray-600 dark:bg-gray-700 dark:text-gray-200 rounded-[8px] px-3 py-2 text-[14px] font-[estedad-regular] focus:outline-none"
+          />
+
+          <textarea
+            rows="4"
+            name="message"
+            placeholder="متن پیام شما..."
+            class="w-full border border-[#E0E0E0] dark:border-gray-600 dark:bg-gray-700 dark:text-gray-200 rounded-[8px] px-3 py-2 text-[14px] font-[estedad-regular] focus:outline-none resize-none"
+          ></textarea>
+
+          <button
+            type="submit"
+            class="w-full bg-[#194BF0] text-white rounded-[8px] py-2 font-[estedad-bold] text-[16px] mt-2"
+          >
+            ارسال
+          </button>
+        </form>
+      </div>
+      <!-- #endregion mobile_form -->
+      <!-- #region footer -->
+      <div
+        class="w-full max-w-[1199px] h-auto lg:h-[432px] rounded-[16px] bg-[#1E1E1EE5] dark:bg-gray-800 border-2 border-transparent dark:border-gray-600 shadow-[#000000]/35 mx-auto px-[24px] py-[56px] mt-20"
+      >
+        <div
+          class="flex flex-col lg:flex-row md:flex-row w-full max-w-[1120px] justify-between items-center mx-auto border border-[#868686] dark:border-gray-600 rounded-[16px] p-4 gap-6 lg:gap-0"
+        >
+          <div
+            class="flex flex-col lg:flex-row items-center justify-center w-full lg:w-[373px] gap-2 lg:border-l border-l-[#868686] dark:border-l-gray-600"
+          >
+            <img src="./public/images/svg/phone-footer.svg" alt="phone" />
+            <div>
+              <h2
+                class="font-estedad-regular text-[16px] text-white text-center mb-2"
+              >
+                ارتباط با ما
+              </h2>
+              <h3
+                class="font-estedad-regular text-[16px] text-white text-center"
+              >
+                0912-2132654
+              </h3>
+            </div>
+          </div>
+
+          <div
+            class="flex flex-col lg:flex-row items-center justify-center w-full lg:w-[373px] gap-2 lg:border-l border-l-[#868686] dark:border-l-gray-600"
+          >
+            <img src="./public/images/svg/envelope-footer.svg" alt="envelope" />
+            <div>
+              <h2
+                class="font-estedad-regular text-[16px] text-white text-center mb-2"
+              >
+                ایمیل
+              </h2>
+              <h3
+                class="font-estedad-regular text-[16px] text-white text-center"
+              >
+                autorent@info.com
+              </h3>
+            </div>
+          </div>
+
+          <div
+            class="flex flex-col lg:flex-row items-center justify-center w-full lg:w-[373px] gap-2"
+          >
+            <img src="./public/images/svg/address-footer.svg" alt="map" />
+            <div>
+              <h2
+                class="font-estedad-regular text-[16px] text-white text-center mb-2"
+              >
+                آدرس
+              </h2>
+              <h3
+                class="font-estedad-regular text-[16px] text-white text-center"
+              >
+                تهران- خ شادمان
+              </h3>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div
+            class="flex flex-col md:flex-row lg:flex-row justify-between border-b-[1px] border-b-[#868686] p-[16px] gap-8"
+          >
+            <div class="w-full md:w-[407px] p-4 text-center md:text-right">
+              <img
+                src="./public/images/footer/footer-logo.png"
+                alt="auto rent"
+                class="mb-4 mx-auto md:mx-0"
+              />
+              <p class="font-estedad-regular text-[14px] text-white">
+                اتورنت با رویکرد اعتماد به مشتری، با در اختیار داشتن بزرگترین
+                ناوگان خودرویی از انواع خودروهای صفر کیلومتر، اقتصادی تا تجاری
+                در سراسر کشور ایران آماده خدمت‌رسانی است.
+              </p>
+            </div>
+
+            <div
+              class="p-[16px] text-center md:text-right text-nowrap flex flex-col gap-6"
+            >
+              <a href="#"
+                ><h3 class="font-estedad-medium text-[14px] text-white">
+                  دسترسی آسان
+                </h3></a
+              >
+              <a href="#"
+                ><h3 class="font-estedad-medium text-[14px] text-white">
+                  سوالات متداول
+                </h3></a
+              >
+              <a href="./contact-us.html"
+                ><h3 class="font-estedad-medium text-[14px] text-white">
+                  تماس با ما
+                </h3></a
+              >
+              <a href="./about.html"
+                ><h3 class="font-estedad-medium text-[14px] text-white">
+                  درباره ما
+                </h3></a
+              >
+            </div>
+
+            <div
+              class="w-full md:w-1/3 mx-auto md:mx-0 mt-4 md:mt-15 text-center md:text-right"
+            >
+              <h3 class="font-estedad-semibold text-[16px] text-white mb-3">
+                خبرنامه
+              </h3>
+
+              <div
+                class="flex w-full h-[40px] border border-[#868686] rounded-[5px] p-1 gap-2"
+              >
+                <input
+                  type="email"
+                  placeholder="ایمیل خود را وارد کنید"
+                  class="flex-1 min-w-0 outline-none font-estedad-regular text-[12px] text-[#C2C2C2] bg-transparent px-2"
+                />
+                <a
+                  href="#"
+                  class="bg-[#FDB713] text-[#212121] font-estedad-semibold text-[14px] min-w-[66px] h-[32px] rounded-[6px] flex items-center justify-center"
+                >
+                  ارسال
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="flex flex-col md:flex-row justify-center items-center gap-2 p-4 text-center"
+          >
+            <img src="./public/images/svg/cc.svg" alt="cc" />
+            <p class="font-estedad-medium text-[14px] text-[#9A9A9A]">
+              تمامی حقوق این وبسایت متعلق به اتورنت می‌باشد
+            </p>
+          </div>
+        </div>
+      </div>
+      <!-- #endregion footer -->
+    </main>
+    <!-- #endregion wrapper -->
+  </body>
+
+  <!-- #region menu_script -->
+  <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const mobileMenu = document.getElementById("mobile-menu");
+
+    if (menuToggle && mobileMenu) {
+      menuToggle.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+        mobileMenu.classList.toggle("flex");
+      });
+    }
+  </script>
+  <!-- #endregion menu_script -->
+</html>
